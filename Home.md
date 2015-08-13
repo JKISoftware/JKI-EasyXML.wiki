@@ -1,0 +1,7 @@
+Welcome to the JKI-EasyXML wiki!
+
+### Roadmap to 3.0 Release
+* BSD open source license (done!)
+* Fix documentation build process (possibly use a different build tool)
+* Performance improvements (waiting on feedback from some users)
+* Possible upgrade of sources to LabVIEW 2013 (from 2011, based on performance and other considerations)
