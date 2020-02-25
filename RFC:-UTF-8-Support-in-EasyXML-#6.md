@@ -1,6 +1,8 @@
-Date: 2020-02-25
-Author: Jim Kring
-Discussion: [Here](https://github.com/JKISoftware/JKI-EasyXML/issues/6)
+# About
+
+- Date: 2020-02-25
+- Author: Jim Kring
+- Discussion: [Here](https://github.com/JKISoftware/JKI-EasyXML/issues/6)
 
 # Background
 
