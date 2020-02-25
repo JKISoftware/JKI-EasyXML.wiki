@@ -1,5 +1,6 @@
 Date: 2020-02-25
 Author: Jim Kring
+Discussion: [Here](https://github.com/JKISoftware/JKI-EasyXML/issues/6)
 
 # Background
 
@@ -27,3 +28,4 @@ We would add some smarts inside of "Easy Parse XML" to check for the encoding in
 
 - Should the new Encoding input on "Easy Generate XML" default to "UTF-8"? would that hurt anyone's existing code that relied on the old behavior?)
 
+[Please discuss here](https://github.com/JKISoftware/JKI-EasyXML/issues/6)
